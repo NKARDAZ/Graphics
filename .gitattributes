@@ -1,0 +1,23 @@
+* text=auto eol=lf
+*.svg text eol=lf
+*.md  text
+
+# =============================================================================
+# Images, icons, design files and media (binary)
+# =============================================================================
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.webp     binary
+*.gif      binary
+*.ico      binary
+*.icns     binary
+*.bmp      binary
+*.tif      binary
+*.tiff     binary
+*.psd      binary
+*.blend    binary
+*.kra      binary
+*.ai       binary
+*.afdesign binary
+*.af       binary
