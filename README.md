@@ -31,10 +31,10 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td><img src="export/projects/git-inter/logo.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/git-inter/logo.svg"></td>
   </tr>
   <tr>
-    <td align="center" width="128">logo.svg</td>
+    <td align="center" width="140">logo.svg</td>
   </tr>
 </table>
 
@@ -44,14 +44,14 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td><img src="export/projects/lampadion/application/logo.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/application/cli.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/application/host.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/application/logo.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/application/cli.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/application/host.svg"></td>
   </tr>
   <tr>
-    <td align="center" width="128">logo.svg</td>
-    <td align="center" width="128">cli.svg</td>
-    <td align="center" width="128">host.svg</td>
+    <td align="center" width="140">logo.svg</td>
+    <td align="center" width="140">cli.svg</td>
+    <td align="center" width="140">host.svg</td>
   </tr>
 </table>
 
@@ -59,74 +59,84 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td><img src="export/projects/lampadion/domain/aghwan.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/ancient-north-arabian.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/ancient-south-arabian.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/carian.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/cypriot-syllabary.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/aghwan.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/ancient-north-arabian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/ancient-south-arabian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/carian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/cypriot-syllabary.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/glagolitic.svg"></td>
   </tr>
   <tr>
-    <td align="center" width="128">aghwan.svg</td>
-    <td align="center" width="128">ancient-north-arabian.svg</td>
-    <td align="center" width="128">ancient-south-arabian.svg</td>
-    <td align="center" width="128">carian.svg</td>
-    <td align="center" width="128">cypriot-syllabary.svg</td>
+    <td align="center" width="140">aghwan.svg</td>
+    <td align="center" width="140">ancient-north-arabian.svg</td>
+    <td align="center" width="140">ancient-south-arabian.svg</td>
+    <td align="center" width="140">carian.svg</td>
+    <td align="center" width="140">cypriot-syllabary.svg</td>
+    <td align="center" width="140">glagolitic.svg</td>
   </tr>
   <tr>
-    <td><img src="export/projects/lampadion/domain/glagolitic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/gothic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/imperial-aramaic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/lycian.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/lydian.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/gothic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/imperial-aramaic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/lycian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/lydian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/manichaean.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-hungarian.svg"></td>
   </tr>
   <tr>
-    <td align="center" width="128">glagolitic.svg</td>
-    <td align="center" width="128">gothic.svg</td>
-    <td align="center" width="128">imperial-aramaic.svg</td>
-    <td align="center" width="128">lycian.svg</td>
-    <td align="center" width="128">lydian.svg</td>
+    <td align="center" width="140">gothic.svg</td>
+    <td align="center" width="140">imperial-aramaic.svg</td>
+    <td align="center" width="140">lycian.svg</td>
+    <td align="center" width="140">lydian.svg</td>
+    <td align="center" width="140">manichaean.svg</td>
+    <td align="center" width="140">old-hungarian.svg</td>
   </tr>
   <tr>
-    <td><img src="export/projects/lampadion/domain/manichaean.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/old-hungarian.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/old-italic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/old-permic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/old-persian.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-italic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-permic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-persian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-turkic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/palmyrene.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/parthian.svg"></td>
   </tr>
   <tr>
-    <td align="center" width="128">manichaean.svg</td>
-    <td align="center" width="128">old-hungarian.svg</td>
-    <td align="center" width="128">old-italic.svg</td>
-    <td align="center" width="128">old-permic.svg</td>
-    <td align="center" width="128">old-persian.svg</td>
+    <td align="center" width="140">old-italic.svg</td>
+    <td align="center" width="140">old-permic.svg</td>
+    <td align="center" width="140">old-persian.svg</td>
+    <td align="center" width="140">old-turkic.svg</td>
+    <td align="center" width="140">palmyrene.svg</td>
+    <td align="center" width="140">parthian.svg</td>
   </tr>
   <tr>
-    <td><img src="export/projects/lampadion/domain/old-turkic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/palmyrene.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/parthian.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/phoenician.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/runic.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/phoenician.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/runic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/samaritan.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/sidetic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/tifinagh.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/ugaritic.svg"></td>
   </tr>
   <tr>
-    <td align="center" width="128">old-turkic.svg</td>
-    <td align="center" width="128">palmyrene.svg</td>
-    <td align="center" width="128">parthian.svg</td>
-    <td align="center" width="128">phoenician.svg</td>
-    <td align="center" width="128">runic.svg</td>
+    <td align="center" width="140">phoenician.svg</td>
+    <td align="center" width="140">runic.svg</td>
+    <td align="center" width="140">samaritan.svg</td>
+    <td align="center" width="140">sidetic.svg</td>
+    <td align="center" width="140">tifinagh.svg</td>
+    <td align="center" width="140">ugaritic.svg</td>
   </tr>
   <tr>
-    <td><img src="export/projects/lampadion/domain/samaritan.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/sidetic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/tifinagh.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/ugaritic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/domain/yijing-taixuanjing.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/domain/yijing-taixuanjing.svg"></td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
   </tr>
   <tr>
-    <td align="center" width="128">samaritan.svg</td>
-    <td align="center" width="128">sidetic.svg</td>
-    <td align="center" width="128">tifinagh.svg</td>
-    <td align="center" width="128">ugaritic.svg</td>
-    <td align="center" width="128">yijing-taixuanjing.svg</td>
+    <td align="center" width="140">yijing-taixuanjing.svg</td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
   </tr>
 </table>
 
@@ -134,14 +144,14 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td><img src="export/projects/lampadion/script/latin.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/script/cyrillic.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/script/hellenic.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/script/latin.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/script/cyrillic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/script/hellenic.svg"></td>
   </tr>
   <tr>
-    <td align="center" width="128">latin.svg</td>
-    <td align="center" width="128">cyrillic.svg</td>
-    <td align="center" width="128">hellenic.svg</td>
+    <td align="center" width="140">latin.svg</td>
+    <td align="center" width="140">cyrillic.svg</td>
+    <td align="center" width="140">hellenic.svg</td>
   </tr>
 </table>
 
@@ -149,14 +159,14 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td><img src="export/projects/lampadion/technical/common.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/technical/extension.svg" width="128"></td>
-    <td><img src="export/projects/lampadion/technical/settings.svg" width="128"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/technical/common.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/technical/extension.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/technical/settings.svg"></td>
   </tr>
   <tr>
-    <td align="center" width="128">common.svg</td>
-    <td align="center" width="128">extension.svg</td>
-    <td align="center" width="128">settings.svg</td>
+    <td align="center" width="140">common.svg</td>
+    <td align="center" width="140">extension.svg</td>
+    <td align="center" width="140">settings.svg</td>
   </tr>
 </table>
 
