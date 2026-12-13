@@ -7,6 +7,9 @@ respect-gitignore = true
   "MD033", # Inline HTML
   "MD041", # First line in file should be a top-level heading
 ]
+"LICENSE_THIRD_PARTY.md" = [
+  "MD033", # Inline HTML
+]
 
 [MD013]
 line-length = 80
