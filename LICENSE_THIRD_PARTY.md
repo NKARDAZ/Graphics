@@ -14,70 +14,31 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`application-icon`⌗`Lampadion`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/application/logo.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Runic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/runic.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Glagolitic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/glagolitic.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Old Turkic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/old-turkic.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Gothic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/gothic.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Old Italic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/old-italic.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Ancient South Arabian`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/ancient-south-arabian.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Carian`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/carian.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Lycian`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/lycian.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Yijing Taixuanjing`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/yijing-taixuanjing.svg`
-    <!---->
     - ⌗`generic-icon`❐`script-icon`⌗`Latin`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/script/latin.svg`
-    <!---->
     - ⌗`generic-icon`❐`script-icon`⌗`Cyrillic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/script/cyrillic.svg`
-    <!---->
     - ⌗`generic-icon`❐`script-icon`⌗`Hellenic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/script/hellenic.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/application/logo.svg`
+  - ⤤ `/export/projects/lampadion/domain/runic.svg`
+  - ⤤ `/export/projects/lampadion/domain/glagolitic.svg`
+  - ⤤ `/export/projects/lampadion/domain/old-turkic.svg`
+  - ⤤`/export/projects/lampadion/domain/gothic.svg`
+  - ⤤ `/export/projects/lampadion/domain/old-italic.svg`
+  - ⤤ `/export/projects/lampadion/domain/ancient-south-arabian.svg`
+  - ⤤ `/export/projects/lampadion/domain/carian.svg`
+  - ⤤ `/export/projects/lampadion/domain/lycian.svg`
+  - ⤤ `/export/projects/lampadion/domain/yijing-taixuanjing.svg`
+  - ⤤ `/export/projects/lampadion/script/latin.svg`
+  - ⤤ `/export/projects/lampadion/script/cyrillic.svg`
+  - ⤤ `/export/projects/lampadion/script/hellenic.svg`
 
 ### Catrinity
 
@@ -87,15 +48,9 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Ancient North Arabian`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/ancient-north-arabian.svg`
-    <!---->
     - ⌗`generic-icon`❐`domain-icon`⌗`Sidetic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/sidetic.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/ancient-north-arabian.svg`
+  - ⤤ `/export/projects/lampadion/domain/sidetic.svg`
 
 ### Noto Sans Old Permic
 
@@ -105,10 +60,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Old Permic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/old-permic.svg`
-    <!---->
+  - ⤤`/export/projects/lampadion/domain/old-permic.svg`
 
 ### Noto Sans Old Hungarian
 
@@ -118,10 +70,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Old Hungarian`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/old-hungarian.svg`
-    <!---->
+  - ⤤`/export/projects/lampadion/domain/old-hungarian.svg`
 
 ### Noto Sans Phoenician
 
@@ -131,10 +80,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Phoenician`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/phoenician.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/phoenician.svg`
 
 ### Noto Sans Lydian
 
@@ -144,10 +90,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Lydian`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/lydian.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/lydian.svg`
 
 ### Noto Sans Ugaritic
 
@@ -157,10 +100,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Ugaritic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/ugaritic.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/ugaritic.svg`
 
 ### Noto Sans Cypriot
 
@@ -170,10 +110,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Cypriot Syllabary`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/cypriot-syllabary.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/cypriot-syllabary.svg`
 
 ### Noto Sans Caucasian Albanian
 
@@ -183,10 +120,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Aghwan`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/aghwan.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/aghwan.svg`
 
 ### Noto Sans Inscriptional Parthian
 
@@ -197,10 +131,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Parthian`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/parthian.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/parthian.svg`
 
 ### Noto Sans Palmyrene
 
@@ -211,10 +142,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Palmyrene`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/palmyrene.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/palmyrene.svg`
 
 ### Noto Sans Imperial Aramaic
 
@@ -225,10 +153,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Imperial Aramaic`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/imperial-aramaic.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/imperial-aramaic.svg`
 
 ### Noto Sans Manichaean
 
@@ -239,10 +164,7 @@ fonts. The fonts themselves are not distributed with this project.
 - Use cases:
   - `/design/lampadion-button-style-icons.af`:
     - ⌗`generic-icon`❐`domain-icon`⌗`Manichaean`❐`button-glyph`
-    <br/>
-    ⤤
-    `/export/projects/lampadion/domain/manichaean.svg`
-    <!---->
+  - ⤤ `/export/projects/lampadion/domain/manichaean.svg`
 
 ## SIL Open Font License 1.1
 
