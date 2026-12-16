@@ -31,22 +31,22 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td align="center" width="140"><img src="export/projects/git-inter/logo.svg"></td>
+    <td align="center" width="140"><img src="export/projects/git-inter/icons/logo.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">logo.svg</td>
   </tr>
 </table>
 
-### - /export/projects/lampadion
+### - /export/projects/lampadion/icons
 
 #### - /application
 
 <table>
   <tr>
-    <td align="center" width="140"><img src="export/projects/lampadion/application/logo.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/application/cli.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/application/host.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/application/logo.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/application/cli.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/application/host.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">logo.svg</td>
@@ -59,12 +59,12 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/aghwan.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/ancient-north-arabian.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/ancient-south-arabian.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/carian.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/cypriot-syllabary.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/glagolitic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/aghwan.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/ancient-north-arabian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/ancient-south-arabian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/carian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/cypriot-syllabary.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/glagolitic.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">aghwan.svg</td>
@@ -75,12 +75,12 @@ original working files available for future modifications.
     <td align="center" width="140">glagolitic.svg</td>
   </tr>
   <tr>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/gothic.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/imperial-aramaic.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/lycian.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/lydian.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/manichaean.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-hungarian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/gothic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/imperial-aramaic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/lycian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/lydian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/manichaean.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/old-hungarian.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">gothic.svg</td>
@@ -91,12 +91,12 @@ original working files available for future modifications.
     <td align="center" width="140">old-hungarian.svg</td>
   </tr>
   <tr>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-italic.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-permic.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-persian.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/old-turkic.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/palmyrene.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/parthian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/old-italic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/old-permic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/old-persian.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/old-turkic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/palmyrene.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/parthian.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">old-italic.svg</td>
@@ -107,12 +107,12 @@ original working files available for future modifications.
     <td align="center" width="140">parthian.svg</td>
   </tr>
   <tr>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/phoenician.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/runic.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/samaritan.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/sidetic.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/tifinagh.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/ugaritic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/phoenician.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/runic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/samaritan.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/sidetic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/tifinagh.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/ugaritic.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">phoenician.svg</td>
@@ -123,7 +123,7 @@ original working files available for future modifications.
     <td align="center" width="140">ugaritic.svg</td>
   </tr>
   <tr>
-    <td align="center" width="140"><img src="export/projects/lampadion/domain/yijing-taixuanjing.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/domain/yijing-taixuanjing.svg"></td>
     <td align="center" width="140"></td>
     <td align="center" width="140"></td>
     <td align="center" width="140"></td>
@@ -144,9 +144,9 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td align="center" width="140"><img src="export/projects/lampadion/script/latin.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/script/cyrillic.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/script/hellenic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/script/latin.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/script/cyrillic.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/script/hellenic.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">latin.svg</td>
@@ -159,9 +159,9 @@ original working files available for future modifications.
 
 <table>
   <tr>
-    <td align="center" width="140"><img src="export/projects/lampadion/technical/common.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/technical/extension.svg"></td>
-    <td align="center" width="140"><img src="export/projects/lampadion/technical/settings.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/technical/common.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/technical/extension.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/technical/settings.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">common.svg</td>
