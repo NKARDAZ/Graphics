@@ -170,6 +170,34 @@ original working files available for future modifications.
   </tr>
 </table>
 
+#### - /ui/control
+
+<table>
+  <tr>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/ui/control/minimize.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/ui/control/maximize.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/ui/control/close.svg"></td>
+  </tr>
+  <tr>
+    <td align="center" width="140">minimize.svg</td>
+    <td align="center" width="140">maximize.svg</td>
+    <td align="center" width="140">settings.svg</td>
+  </tr>
+</table>
+
+#### - /ui/section
+
+<table>
+  <tr>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/ui/section/compose.svg"></td>
+    <td align="center" width="140"><img src="export/projects/lampadion/icons/ui/section/hotkey.svg"></td>
+  </tr>
+  <tr>
+    <td align="center" width="140">compose.svg</td>
+    <td align="center" width="140">hotkey.svg</td>
+  </tr>
+</table>
+
 ## Licensing
 
 Unless otherwise specified, graphical materials in this repository are licensed
