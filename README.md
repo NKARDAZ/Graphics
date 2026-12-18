@@ -27,13 +27,17 @@ original working files available for future modifications.
 
 ## Catalogue
 
-### - /export/projects/git-inter/icons
+### - /export/projects/git-[tools, inter, trans]/icons
 
 <table>
   <tr>
+    <td align="center" width="140"><img src="export/projects/git-tools/icons/logo.svg"></td>
     <td align="center" width="140"><img src="export/projects/git-inter/icons/logo.svg"></td>
+    <td align="center" width="140"><img src="export/projects/git-trans/icons/logo.svg"></td>
   </tr>
   <tr>
+    <td align="center" width="140">logo.svg</td>
+    <td align="center" width="140">logo.svg</td>
     <td align="center" width="140">logo.svg</td>
   </tr>
 </table>
