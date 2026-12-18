@@ -27,11 +27,22 @@ original working files available for future modifications.
 
 ## Catalogue
 
-### - /export/projects/git-inter
+### - /export/projects/git-inter/icons
 
 <table>
   <tr>
     <td align="center" width="140"><img src="export/projects/git-inter/icons/logo.svg"></td>
+  </tr>
+  <tr>
+    <td align="center" width="140">logo.svg</td>
+  </tr>
+</table>
+
+### - /export/organizations/opificium-cogitationis/icons
+
+<table>
+  <tr>
+    <td align="center" width="140"><img src="export/organizations/opificium-cogitationis/icons/logo.svg"></td>
   </tr>
   <tr>
     <td align="center" width="140">logo.svg</td>
